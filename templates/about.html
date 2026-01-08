@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+    <div class="Container">
+        <h1>About Me...</h1>
+        <ol> 
+        <p>
+            {% for name in names %}
+                {% if name == 'Sherif' %}
+                    <li>Sherif is the best!</li>
+                {% else %}
+                    <li>{{ name }}</li>                
+                {%endif%}
+            {% endfor %}
+        </ol>
+        </p>
+    </div>
+{% endblock %}
